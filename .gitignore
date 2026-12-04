@@ -1,0 +1,4 @@
+# Persisted records are runtime data, not application source.
+listing-data/
+.env
+node_modules/
